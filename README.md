@@ -3,7 +3,7 @@
 Verificación formal en **Lean 4.36.0** (sin Mathlib, `0 sorry`, `0 native_decide`, `0` axiomas personalizados) de **122 leyes oficiales vigentes en México** (federales y las 32 leyes fiscales estatales) y sus fórmulas de impuestos, nómina, IMSS, CFDI 4.0 y contabilidad.
 
 - **Estudio interactivo y calculadoras:** https://fiscalisto.com/verificacion-formal
-- **Alcance:** 15 módulos · 98 teoremas verificados por el kernel de Lean 4 en segundos.
+- **Alcance:** 15 módulos · 99 teoremas verificados por el kernel de Lean 4 en segundos.
 
 ## Cómo verificarlo en su computadora
 
@@ -25,7 +25,7 @@ Al no depender de Mathlib, `lake build` compila y verifica todos los teoremas en
 | Zona muerta Subsidio al Empleo 2026 | Decreto Subsidio | Subir `$0.01` sobre `$11,492.66/mes` recorta el neto en **`−$535.64/mes`** |
 | Reforma LISR 2027 (tope `$50M`) | LISR Art. 78-C | Rebasar `$50,000,000` por `$0.01` dispara **`+$750,000`** de ISR inmediato |
 | 12 de 32 estados en Salario Mínimo | Leyes de Hacienda | Tabasco Art. 97 mezcla UMA y DSMGV en la misma tabla (**`+186.5%`**); CDMX Art. 504 (**`$79,092`**) |
-| IMSS Patronal CEAV 2023–2030 | LSS Art. 168 | Cruzar `4.00 UMAs` sube **`+$128.40/mes`** (2026) / **`+$256.52/mes`** (2030); **3 bandas (`1.01–2.50 UMAs`)** son inalcanzables en 2026 |
+| IMSS Patronal CEAV 2023–2030 | LSS Art. 168 | Subir `$0.01/día` sobre el mínimo dispara **`+$289.04` a `+$974.19/mes`** de CEAV patronal (2026–2030); cruzar `4.00 UMAs` sube **`+$128.40` / `+$256.52`**; **3 bandas (`1.01–2.50 UMAs`)** son inalcanzables |
 | Prima de antigüedad (renuncia) | LFT Art. 162 fr. III | 14 años = **`$0.00`**; 15 años = hasta **`$113,414.40`** (General) / **`$158,713.20`** (Frontera) |
 | Aguinaldo salario mínimo vs. 30 UMAs | LISR Art. 93 fr. XIV | 15 días de SMG (`$4,725.60`) ya superan la exención de 30 UMAs (`$3,519.30`) por **`$1,206.30`** |
 | Deducciones anuales apiladas | LISR Arts. 151, 185 | Combinar las 4 bolsas independientes desbloquea hasta **`$604,446.40`** deducibles en 2026 |

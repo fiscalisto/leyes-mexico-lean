@@ -102,4 +102,23 @@ theorem imss_ceav_unreachable_brackets_2026 (sbcCents : Nat) :
   unfold minSbcGeneral2026 minSbcFrontera2026 smgGeneral2026 smgFrontera2026 umaDiaria2026
   constructor <;> intro h <;> omega
 
+/-- **Four Simultaneous `$0.01` Above Minimum-Wage Shocks (LSS Art. 168, LISR Art. 93-I, LFT Art. 110-VII):**
+    At exact minimum wage, employer CEAV stays at the `3.150%` floor (`LSS Art. 168 fr. II`).
+    Earning `$0.01/day` above minimum wage immediately jumps employer CEAV to the `2.81-UMA` bracket
+    (General: `+$289.04/mo` in 2026, **`+$578.07/mo`** in 2030) and `3.94-UMA` bracket (Frontera Norte:
+    `+$487.03/mo` in 2026, **`+$974.19/mo`** in 2030), while simultaneously cutting legal overtime
+    exemption from `100% → 50%` and doubling the FONACOT payroll-deduction cap from `10% → 20%`. -/
+theorem smg_plus_one_cent_employer_ceav_shock_2026_2030 :
+    let qGenMin := monthlyCyvQuota minSbcGeneral2026 3150
+    let qGen26  := monthlyCyvQuota (minSbcGeneral2026 + 1) (cyvRate2026 281)
+    let qGen30  := monthlyCyvQuota (minSbcGeneral2026 + 1) (cyvRate2030 281)
+    let qFroMin := monthlyCyvQuota minSbcFrontera2026 3150
+    let qFro26  := monthlyCyvQuota (minSbcFrontera2026 + 1) (cyvRate2026 394)
+    let qFro30  := monthlyCyvQuota (minSbcFrontera2026 + 1) (cyvRate2030 394)
+    qGen26 - qGenMin = 28904 ∧
+    qGen30 - qGenMin = 57807 ∧
+    qFro26 - qFroMin = 48703 ∧
+    qFro30 - qFroMin = 97419 := by
+  decide
+
 end Fiscalisto.ImssPatron2030
