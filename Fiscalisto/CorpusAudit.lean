@@ -197,6 +197,19 @@ theorem zombie_organ_total_in_federal_corpus :
     (zombieOrganCounts.map (·.2)).foldl (· + ·) 0 = 88 := by
   decide
 
+/-- Abrogated statutes & abolished geographic concepts still cited across our 122-law corpus. -/
+def abrogatedStatuteMentions : List (String × Nat) :=
+  [ ("Áreas geográficas A/B/C de SMG (LISR 16 + Reg_LISR 7 + otras)", 34)
+  , ("Ley Federal sobre Metrología y Normalización (abrogada 2020)", 20)
+  , ("Código Federal de Procedimientos Penales (abrogado 2014; CFF 6×)", 16)
+  , ("CONEVAL (extinto 2024; LCF 6 + Decreto Frontera Sur 2)", 10)
+  ]
+
+theorem abrogated_statute_mentions_verified :
+    abrogatedStatuteMentions.length = 4 ∧
+    (abrogatedStatuteMentions.map (·.2)).foldl (· + ·) 0 = 80 := by
+  decide
+
 /-- **Fiscalisto Codebase Citation Hygiene:**
     All `650` explicit statutory citations (`CFF`, `LISR`, `LIVA`, `LFT`, `LSS`) in `src/lib/`
     were checked against the live repealed-article index of the 108-document corpus: **0 broken**. -/

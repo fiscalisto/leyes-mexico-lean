@@ -12,3 +12,4 @@ import Fiscalisto.AccountingAndRep
 import Fiscalisto.CfdiRounding
 import Fiscalisto.JornadaAndLabor2027
 import Fiscalisto.CorpusAudit
+import Fiscalisto.ReformasVerificadas

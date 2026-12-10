@@ -3,7 +3,7 @@
 Verificación formal en **Lean 4.36.0** (sin Mathlib, `0 sorry`, `0 native_decide`, `0` axiomas personalizados) de **122 leyes oficiales vigentes en México** (federales y las 32 leyes fiscales estatales) y sus fórmulas de impuestos, nómina, IMSS, CFDI 4.0 y contabilidad.
 
 - **Estudio interactivo y calculadoras:** https://fiscalisto.com/verificacion-formal
-- **Alcance:** 14 módulos · 91 teoremas verificados por el kernel de Lean 4 en segundos.
+- **Alcance:** 15 módulos · 98 teoremas verificados por el kernel de Lean 4 en segundos.
 
 ## Cómo verificarlo en su computadora
 
@@ -48,6 +48,7 @@ Al no depender de Mathlib, `lake build` compila y verifica todos los teoremas en
 12. `Fiscalisto/CfdiRounding.lean` — Tolerancia CFDI 4.0 Anexo 20 y factura global
 13. `Fiscalisto/JornadaAndLabor2027.lean` — Reforma 40 horas (2026–2030) y Vacaciones Dignas
 14. `Fiscalisto/CorpusAudit.lean` — Auditoría formal de 122 leyes y los 32 estados
+15. `Fiscalisto/ReformasVerificadas.lean` — Propuestas legislativas verificadas (cero zonas muertas, monotonicidad `∀ a ≤ b`)
 
 ## Licencia
 
