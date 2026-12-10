@@ -1,9 +1,9 @@
 # Leyes Fiscales y Laborales de México en Lean 4
 
-Verificación formal en **Lean 4.36.0** (sin Mathlib, `0 sorry`, `0 native_decide`, `0` axiomas personalizados) de **122 leyes oficiales vigentes en México** (federales y las 32 leyes fiscales estatales) y sus fórmulas de impuestos, nómina, IMSS, CFDI 4.0 y contabilidad.
+Verificación formal en **Lean 4.36.0** (sin Mathlib, `0 sorry`, `0 native_decide`, `0` axiomas personalizados) de **180 textos legales oficiales vigentes en México** (leyes federales, reglamentos SAT/IMSS/INFONAVIT/IEPS/Antilavado/LFEA y los **32 estados** con Ley de Hacienda + Código Fiscal) y sus fórmulas de impuestos, nómina, IMSS, CFDI 4.0 y contabilidad.
 
 - **Estudio interactivo y calculadoras:** https://fiscalisto.com/verificacion-formal
-- **Alcance:** 15 módulos · 99 teoremas verificados por el kernel de Lean 4 en segundos.
+- **Alcance:** 16 módulos · 105 teoremas verificados por el kernel de Lean 4 en segundos (`Audit.lean` incluye `#print axioms`).
 
 ## Cómo verificarlo en su computadora
 
@@ -13,6 +13,7 @@ Requisitos: [elan](https://github.com/leanprover/elan) (instala Lean 4.36.0 auto
 git clone https://github.com/fiscalisto/leyes-mexico-lean.git
 cd leyes-mexico-lean
 lake build
+lake env lean Audit.lean   # verifica #print axioms en cada teorema
 ```
 
 Al no depender de Mathlib, `lake build` compila y verifica todos los teoremas en unos segundos.
@@ -47,8 +48,10 @@ Al no depender de Mathlib, `lake build` compila y verifica todos los teoremas en
 11. `Fiscalisto/AccountingAndRep.lean` — Partida doble y Complemento de Pago 2.0
 12. `Fiscalisto/CfdiRounding.lean` — Tolerancia CFDI 4.0 Anexo 20 y factura global
 13. `Fiscalisto/JornadaAndLabor2027.lean` — Reforma 40 horas (2026–2030) y Vacaciones Dignas
-14. `Fiscalisto/CorpusAudit.lean` — Auditoría formal de 122 leyes y los 32 estados
+14. `Fiscalisto/CorpusAudit.lean` — Auditoría formal de 180 textos oficiales, RISAT Art. 12 fr. XLV y los 32 estados
 15. `Fiscalisto/ReformasVerificadas.lean` — Propuestas legislativas verificadas (cero zonas muertas, monotonicidad `∀ a ≤ b`)
+16. `Fiscalisto/ErrorDeSaltoScjn.lean` — Doctrina SCJN de «error de salto» (P./J. 90/99 y 109/99): 4 violaciones activas y cumplimiento universal de propuestas marginales
+17. `Audit.lean` — Verificación pública `#print axioms` sobre el kernel de Lean 4
 
 ## Licencia
 

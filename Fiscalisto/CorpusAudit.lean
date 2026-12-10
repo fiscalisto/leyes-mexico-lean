@@ -160,6 +160,7 @@ def confirmedBrokenCitations : List VerifiedCitationDefect :=
   , ⟨"RLISR-141",   "Federal (Reglamento)", "Reglamento LISR", "Art. 141", "LISR", "Art. 84 (escuela-empresa)", .repealed "DOF 2020-12-08"⟩
   , ⟨"RLISR-186",   "Federal (Reglamento)", "Reglamento LISR", "Art. 186", "LISR", "Art. 111 (RIF)", .repealed "DOF 2021-11-12"⟩
   , ⟨"RLIVA-22B",   "Federal (Reglamento)", "Reglamento LIVA", "Art. 22-B", "LIVA", "Art. 5o.-E (RIF IVA)", .repealed "DOF 2021-11-12"⟩
+  , ⟨"RISAT-12XLV", "Federal (Reglamento)", "Reglamento Interior SAT", "Art. 30 (Hidrocarburos)", "RISAT", "Art. 12 fr. XLV (solo tiene 44 fr.)", .repealed "Inexistente"⟩
   , ⟨"LIVA-5F",     "Federal", "LIVA", "Art. 5o.-F", "CPEUM", "SMG del área geográfica del DF", .repealed "DOF 2016-01-27"⟩
   , ⟨"LFT-811",     "Federal (Laboral)", "LFT", "Art. 811", "LFT", "Art. 884", .repealed "DOF 2019-05-01"⟩
   , ⟨"LFT-899F",    "Federal (Laboral)", "LFT", "Art. 899-F fr. V", "LFT", "Art. 707", .repealed "DOF 2019-05-01"⟩
@@ -173,7 +174,7 @@ def isRepealed : ProvisionStatus → Bool
 
 /-- **Every single defect in `confirmedBrokenCitations` targets a formally repealed provision.** -/
 theorem all_confirmed_citations_target_repealed :
-    confirmedBrokenCitations.length = 12 ∧
+    confirmedBrokenCitations.length = 13 ∧
     confirmedBrokenCitations.all (fun d => isRepealed d.targetStatus) = true := by
   decide
 
