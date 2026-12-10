@@ -22,7 +22,7 @@ Al no depender de Mathlib, `lake build` compila y verifica todos los teoremas en
 | Hallazgo | Ley | Resultado demostrado en Lean 4 |
 | --- | --- | --- |
 | Zona muerta Frontera Norte 2026 | LISR Art. 96 + LSS | Subir `$0.01/día` sobre el salario mínimo recorta el sueldo neto en **`−$1,487.61/mes`** |
-| Zona muerta Subsidio al Empleo 2026 | Decreto Subsidio | Subir `$0.01` sobre `$10,171.00/mes` recorta el neto en **`−$535.64/mes`** |
+| Zona muerta Subsidio al Empleo 2026 | Decreto Subsidio | Subir `$0.01` sobre `$11,492.66/mes` recorta el neto en **`−$535.64/mes`** |
 | Reforma LISR 2027 (tope `$50M`) | LISR Art. 78-C | Rebasar `$50,000,000` por `$0.01` dispara **`+$750,000`** de ISR inmediato |
 | 12 de 32 estados en Salario Mínimo | Leyes de Hacienda | Tabasco Art. 97 mezcla UMA y DSMGV en la misma tabla (**`+186.5%`**); CDMX Art. 504 (**`$79,092`**) |
 | IMSS Patronal CEAV 2023–2030 | LSS Art. 168 | Cruzar `4.00 UMAs` sube **`+$128.40/mes`** (2026) / **`+$256.52/mes`** (2030); **3 bandas (`1.01–2.50 UMAs`)** son inalcanzables en 2026 |
