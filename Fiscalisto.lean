@@ -1,0 +1,14 @@
+import Fiscalisto.Isr2026
+import Fiscalisto.PayrollImss2026
+import Fiscalisto.ResicoAndSavings
+import Fiscalisto.DividendsAndCufin
+import Fiscalisto.CorporatePmAndCu
+import Fiscalisto.RegimesAndShields
+import Fiscalisto.AguinaldoFiniquito
+import Fiscalisto.IvaAndRecargos
+import Fiscalisto.ImssPatron2030
+import Fiscalisto.CorporateCompliance
+import Fiscalisto.AccountingAndRep
+import Fiscalisto.CfdiRounding
+import Fiscalisto.JornadaAndLabor2027
+import Fiscalisto.CorpusAudit

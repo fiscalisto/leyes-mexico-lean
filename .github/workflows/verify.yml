@@ -1,0 +1,31 @@
+name: Verify Lean 4 Proofs
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lake-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan + Lean toolchain
+        run: |
+          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build and verify zero sorry / native_decide / custom axioms
+        run: |
+          lake build
+          python3 - <<'PY'
+          import glob, re, sys
+          for path in sorted(glob.glob("Fiscalisto/*.lean")):
+              src = open(path).read()
+              src = re.sub(r"/-.*?-/", "", src, flags=re.S)
+              src = re.sub(r"--.*", "", src)
+              for forbidden in ("sorry", "native_decide", "axiom"):
+                  if re.search(rf"\b{forbidden}\b", src):
+                      print(f"Forbidden token {forbidden} in {path}")
+                      sys.exit(1)
+          print("Zero sorry, zero native_decide, zero custom axioms.")
+          PY

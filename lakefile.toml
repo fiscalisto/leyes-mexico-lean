@@ -1,0 +1,6 @@
+name = "leyes-mexico-lean"
+version = "1.0.0"
+defaultTargets = ["Fiscalisto"]
+
+[[lean_lib]]
+name = "Fiscalisto"
