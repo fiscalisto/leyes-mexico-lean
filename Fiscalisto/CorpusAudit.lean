@@ -155,8 +155,12 @@ structure VerifiedCitationDefect where
 def confirmedBrokenCitations : List VerifiedCitationDefect :=
   [ ⟨"CFF-82-XIII", "Federal", "CFF", "Art. 82 fr. XIII", "CFF", "Art. 81 fr. XIII", .repealed "DOF 2013-12-09"⟩
   , ⟨"CFF-82-XV",   "Federal", "CFF", "Art. 82 fr. XV",   "CFF", "Art. 81 fr. XV",   .repealed "DOF 2013-12-09"⟩
+  , ⟨"CFF-83-84",   "Federal", "CFF", "Art. 83",          "LISR", "Art. 84 (escuela-empresa)", .repealed "DOF 2020-12-08"⟩
+  , ⟨"CFF-92-194",  "Federal", "CFF", "Art. 92",          "CFPP", "Art. 194 (abrogado)", .repealed "DOF 2014-03-05"⟩
   , ⟨"RLISR-141",   "Federal (Reglamento)", "Reglamento LISR", "Art. 141", "LISR", "Art. 84 (escuela-empresa)", .repealed "DOF 2020-12-08"⟩
   , ⟨"RLISR-186",   "Federal (Reglamento)", "Reglamento LISR", "Art. 186", "LISR", "Art. 111 (RIF)", .repealed "DOF 2021-11-12"⟩
+  , ⟨"RLIVA-22B",   "Federal (Reglamento)", "Reglamento LIVA", "Art. 22-B", "LIVA", "Art. 5o.-E (RIF IVA)", .repealed "DOF 2021-11-12"⟩
+  , ⟨"LIVA-5F",     "Federal", "LIVA", "Art. 5o.-F", "CPEUM", "SMG del área geográfica del DF", .repealed "DOF 2016-01-27"⟩
   , ⟨"LFT-811",     "Federal (Laboral)", "LFT", "Art. 811", "LFT", "Art. 884", .repealed "DOF 2019-05-01"⟩
   , ⟨"LFT-899F",    "Federal (Laboral)", "LFT", "Art. 899-F fr. V", "LFT", "Art. 707", .repealed "DOF 2019-05-01"⟩
   , ⟨"CCF-23",      "Federal (Civil)", "Código Civil Federal", "Art. 23", "Código Civil Federal", "Art. 435", .repealed "Derogado"⟩
@@ -169,7 +173,7 @@ def isRepealed : ProvisionStatus → Bool
 
 /-- **Every single defect in `confirmedBrokenCitations` targets a formally repealed provision.** -/
 theorem all_confirmed_citations_target_repealed :
-    confirmedBrokenCitations.length = 8 ∧
+    confirmedBrokenCitations.length = 12 ∧
     confirmedBrokenCitations.all (fun d => isRepealed d.targetStatus) = true := by
   decide
 
